@@ -1,4 +1,4 @@
-module github.com/ondrajz/route-transition-lab/lab
+module github.com/ondrajz/between-pings-labs/01-route-transition/live
 
 go 1.24.0
 

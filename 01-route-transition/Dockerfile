@@ -1,8 +1,8 @@
 FROM golang:1.26-alpine@sha256:4d2cf55d41880773be5cf6ad35fbdd53d3555d44e476a7892594482eac973bbe AS build
 WORKDIR /src
-COPY lab/go.mod lab/go.sum ./
+COPY live/go.mod live/go.sum ./
 RUN go mod download
-COPY lab/controller.go ./
+COPY live/controller.go ./
 RUN CGO_ENABLED=0 go build -mod=readonly -o /control .
 
 FROM ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09
@@ -25,5 +25,5 @@ RUN set -eu; \
 
 WORKDIR /lab
 COPY --from=build /control ./
-COPY lab/*.sh lab/*.py analyze.py ./
+COPY live/*.sh live/*.py analyze.py ./
 ENTRYPOINT ["bash", "setup.sh"]

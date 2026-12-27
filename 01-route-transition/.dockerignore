@@ -1,5 +1,7 @@
 *
-!analyze.py
+!go.mod
+!go.sum
+!*.go
+!internal/
 !live/
-live/control
-live/__pycache__/
+live/live

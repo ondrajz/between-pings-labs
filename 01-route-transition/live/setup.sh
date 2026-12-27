@@ -45,6 +45,6 @@ for i in 0 1 2; do
     cli set interface ip address "host-port$i" "10.23.$i.1/24"
     cli set ip neighbor static "host-port$i" "10.23.$i.2" "02:00:00:00:02:0$i"
 done
-python3 run.py "$1"
+./record "$1"
 gzip /output/probes.pcap
-python3 analyze.py /output
+./replay /output

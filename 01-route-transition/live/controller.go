@@ -1,98 +1,81 @@
-// A persistent GoVPP client. Each input line triggers one update and returns its timings.
+//go:build linux
+
 package main
 
 import (
-	"bufio"
 	"context"
-	"encoding/json"
 	"fmt"
 	"log"
-	"os"
+	"regexp"
 	"strconv"
 	"time"
 
-	"go.fd.io/govpp"
+	"github.com/ondrajz/between-pings-labs/01-route-transition/internal/record"
 	"go.fd.io/govpp/binapi/fib_types"
 	"go.fd.io/govpp/binapi/ip"
 	"go.fd.io/govpp/binapi/ip_types"
 )
 
-type call struct {
-	Op    string `json:"op"`
-	Start int64  `json:"start_ns"`
-	End   int64  `json:"end_ns"`
+type controller struct {
+	client ip.RPCService
+	prefix ip_types.Prefix
+	paths  map[string]fib_types.FibPath
 }
 
-func main() {
-	if len(os.Args) != 3 {
-		log.Fatal("usage: control A_sw_if_index B_sw_if_index")
-	}
-	conn, err := govpp.Connect("/run/route-api.sock")
-	if err != nil {
-		log.Fatal(err)
-	}
-	defer conn.Disconnect()
-	client := ip.NewServiceClient(conn)
+func newController(client ip.RPCService) controller {
+	interfaces := cli("show", "interface")
 	prefix, err := ip_types.ParsePrefix("198.51.100.0/24")
-	if err != nil {
-		log.Fatal(err)
-	}
+	check(err)
 	paths := make(map[string]fib_types.FibPath)
 	for i, name := range []string{"A", "B"} {
-		index, err := strconv.ParseUint(os.Args[i+1], 10, 32)
-		if err != nil {
-			log.Fatal(err)
+		pattern := fmt.Sprintf(`(?m)^host-port%d\s+(\d+)\s+up`, i+1)
+		match := regexp.MustCompile(pattern).FindStringSubmatch(interfaces)
+		if match == nil {
+			log.Fatalf("missing interface for %s:\n%s", name, interfaces)
 		}
+		index, err := strconv.ParseUint(match[1], 10, 32)
+		check(err)
 		hop, err := ip_types.ParseIP4Address(fmt.Sprintf("10.23.%d.2", i+1))
-		if err != nil {
-			log.Fatal(err)
-		}
+		check(err)
 		paths[name] = fib_types.FibPath{
 			SwIfIndex: uint32(index), Weight: 1,
 			Nh: fib_types.FibPathNh{Address: ip_types.AddressUnionIP4(hop)},
 		}
 	}
 
-	update := func(op string) call {
-		req := &ip.IPRouteAddDel{
-			IsAdd: op != "delete", IsMultipath: false,
-			Route: ip.IPRoute{TableID: 77, Prefix: prefix},
-		}
-		if req.IsAdd {
-			req.Route.Paths = []fib_types.FibPath{paths[op]}
-		}
-		ctx, cancel := context.WithTimeout(context.Background(), 3*time.Second)
-		defer cancel()
-		start := time.Now().UnixNano()
-		_, err := client.IPRouteAddDel(ctx, req)
-		end := time.Now().UnixNano()
-		if err != nil {
-			log.Fatal(err)
-		}
-		return call{op, start, end}
-	}
+	return controller{client, prefix, paths}
+}
 
-	input := bufio.NewScanner(os.Stdin)
-	output := json.NewEncoder(os.Stdout)
-	for input.Scan() {
-		var calls []call
-		switch cmd := input.Text(); cmd {
-		case "A", "B":
-			calls = append(calls, update(cmd))
-		case "delete-add", "pause":
-			calls = append(calls, update("delete"))
-			if cmd == "pause" {
-				time.Sleep(50 * time.Millisecond)
-			}
-			calls = append(calls, update("B"))
-		default:
-			log.Fatalf("unknown command %q", cmd)
+func (c controller) move(method string) []record.Call {
+	switch method {
+	case "replace":
+		return []record.Call{c.update("B")}
+	case "delete-add", "pause":
+		del := c.update("delete")
+		if method == "pause" {
+			time.Sleep(50 * time.Millisecond)
 		}
-		if err := output.Encode(calls); err != nil {
-			log.Fatal(err)
-		}
+		return []record.Call{del, c.update("B")}
+	case "steady-A", "steady-B":
+		return []record.Call{}
+	default:
+		panic("unknown method: " + method)
 	}
-	if err := input.Err(); err != nil {
-		log.Fatal(err)
+}
+
+func (c controller) update(op string) record.Call {
+	req := &ip.IPRouteAddDel{
+		IsAdd: op != "delete", IsMultipath: false,
+		Route: ip.IPRoute{TableID: 77, Prefix: c.prefix},
 	}
+	if req.IsAdd {
+		req.Route.Paths = []fib_types.FibPath{c.paths[op]}
+	}
+	ctx, cancel := context.WithTimeout(context.Background(), 3*time.Second)
+	defer cancel()
+	start := time.Now().UnixNano()
+	_, err := c.client.IPRouteAddDel(ctx, req)
+	end := time.Now().UnixNano()
+	check(err)
+	return record.Call{Op: op, Start: start, End: end}
 }

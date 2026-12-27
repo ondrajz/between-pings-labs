@@ -1,13 +1,14 @@
 FROM golang:1.26-alpine@sha256:4d2cf55d41880773be5cf6ad35fbdd53d3555d44e476a7892594482eac973bbe AS build
 WORKDIR /src
-COPY live/go.mod live/go.sum ./
+COPY go.mod go.sum ./
 RUN go mod download
-COPY live/controller.go ./
-RUN CGO_ENABLED=0 go build -mod=readonly -o /control .
+COPY . .
+RUN CGO_ENABLED=0 go build -mod=readonly -o /bin/record ./live && \
+    CGO_ENABLED=0 go build -mod=readonly -o /bin/replay .
 
 FROM ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09
 RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
-    ca-certificates curl iproute2 libnl-route-3-200 libunwind8 python3 tcpdump util-linux \
+    ca-certificates curl iproute2 libnl-route-3-200 libunwind8 tcpdump util-linux \
     && rm -rf /var/lib/apt/lists/*
 
 # Extract the upstream binaries without installing a system service.
@@ -24,6 +25,6 @@ RUN set -eu; \
     rm /tmp/vpp.deb; ldconfig
 
 WORKDIR /lab
-COPY --from=build /control ./
-COPY live/*.sh live/*.py analyze.py ./
+COPY --from=build /bin/record /bin/replay ./
+COPY live/setup.sh ./
 ENTRYPOINT ["bash", "setup.sh"]

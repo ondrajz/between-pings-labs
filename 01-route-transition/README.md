@@ -8,16 +8,17 @@ timestamps with the [GoVPP](https://github.com/FDio/govpp) calls.
 
 ## Replay the two posts
 
-Python 3.10+ is enough. The capture is included. No root, Docker or live network needed.
+The capture is included. Replay uses only the Go 1.24+ standard library
+and runs offline without Docker or elevated privileges.
 
 ```sh
 git clone https://github.com/ondrajz/between-pings-labs.git
 cd between-pings-labs/01-route-transition
-python3 analyze.py
+go run .
 ```
 
 The command checks all 63 trials and prints two examples from the recording.
-Use `python3 analyze.py --trial 13 --trial 18` to select them explicitly.
+Use `go run . -trial 13 -trial 18` to select them explicitly.
 
 ### Missing packets
 
@@ -73,8 +74,9 @@ new output directory is mounted from the host.
 ```
 
 Each run prints the results and saves `probes.pcap.gz` and `run.json` under a
-new `results/run-…/` directory. Pass that directory to `python3 analyze.py`
-to replay it. Trial IDs start at zero. By default the analyzer shows the first
+new `results/run-…/` directory. Pass that directory to `go run .` to replay
+it, for example `go run . -trial 4 results/run-XXXXXXXX` with your run ID.
+Trial IDs start at zero. By default the analyzer shows the first
 delete/add trial with loss and the first replacement with egress B before
 return. If either event never occurs, it shows the first trial of that method.
 Expect different timings and loss counts across runs.
@@ -90,14 +92,17 @@ UDP sender ── 1,000 probes/s ── VPP table 77 ┤
   Only the next hop for `198.51.100.0/24` changes.
 * Each trial sends one UDP flow for four seconds, with sequence numbers
   0–3999. Updates start near two seconds, with seeded jitter of ±4 ms.
-  The [runner](live/run.py) checks the route before and after each trial.
+  The [Go runner](live/run_linux.go) checks the route before and after each trial.
+  The [sender and receivers](live/probe_linux.go) use separate network namespaces.
+  The runner leaves 100 ms for queued probes to drain before resetting the
+  route. Go's timer scheduling and jitter sequence differ from the original recording.
 * Trials 0 and 1 hold A and B steady. Trial 2 deliberately waits 50 ms between
   delete and add to check that the test detects loss. These controls are
   excluded from the comparison. Subsequent trials alternate delete/add and replace.
-* One Linux SLL2 capture covers all three router interfaces. The [analyzer](analyze.py)
+* One Linux SLL2 capture covers all three router interfaces. The [analyzer](replay.go)
   pairs `(trial, sequence)` across interfaces, checks capture drops, missing
   ingress probes and duplicate delivery, and compares egress totals with the
   two UDP applications. `run.json` holds interface indices (ingress, A, B),
   receiver counts and client call boundaries in Unix nanoseconds.
 
-`python3 -m unittest` checks the published recording against the original results.
+`go test .` checks the published recording against the original results.

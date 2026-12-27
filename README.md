@@ -13,12 +13,12 @@ in one call lost none in the recorded sample.
 * [Packets 1998 and 1999](01-route-transition/#missing-packets) reached the router. Neither receiver saw them.
 * [Packet 2001](01-route-transition/#packet-2001) reached the router before the controller requested a change and took the new path.
 
-Replay both observations with Python 3.10+ and the standard library:
+Replay both observations with Go 1.24+ and the standard library:
 
 ```sh
 git clone https://github.com/ondrajz/between-pings-labs.git
 cd between-pings-labs/01-route-transition
-python3 analyze.py
+go run .
 ```
 
 For a fresh run, see the [Linux and Docker instructions](01-route-transition/#run-a-new-experiment).

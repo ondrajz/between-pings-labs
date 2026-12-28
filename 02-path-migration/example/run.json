@@ -1,0 +1,2574 @@
+{
+  "receiver_ifindices": [
+    2,
+    3
+  ],
+  "capture_drops": 0,
+  "trials": [
+    {
+      "id": 1,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798450997625415416,
+      "call_end_ns": 1798450997625647326,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 2,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798450998737570777,
+      "call_end_ns": 1798450998737812851,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 3,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798450999847619465,
+      "call_end_ns": 1798450999847918309,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 4,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451000959543635,
+      "call_end_ns": 1798451000959761943,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "rejected": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 5,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451002071524497,
+      "call_end_ns": 1798451002071748490,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 6,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451003181467307,
+      "call_end_ns": 1798451003181666583,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 7,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451004294400444,
+      "call_end_ns": 1798451004294623779,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 993,
+      "a_after_marker": [
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 8,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451005406377824,
+      "call_end_ns": 1798451005406614056,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 9,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451006516432130,
+      "call_end_ns": 1798451006516666194,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 10,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451007625433924,
+      "call_end_ns": 1798451007625649906,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 11,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451008734362052,
+      "call_end_ns": 1798451008734553252,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 12,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451009843475130,
+      "call_end_ns": 1798451009843695945,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 13,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451010953062970,
+      "call_end_ns": 1798451010954158431,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 995,
+      "a_after_marker": [
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 14,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451012064385534,
+      "call_end_ns": 1798451012064587111,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 15,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451013174470215,
+      "call_end_ns": 1798451013174950065,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 16,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451014284461534,
+      "call_end_ns": 1798451014284693201,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 17,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451015394587525,
+      "call_end_ns": 1798451015394832669,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 18,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451016505513831,
+      "call_end_ns": 1798451016505762366,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 19,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451017617511725,
+      "call_end_ns": 1798451017617701741,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 20,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451018726467172,
+      "call_end_ns": 1798451018726671954,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 21,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451019835468065,
+      "call_end_ns": 1798451019835688673,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 22,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451020946474754,
+      "call_end_ns": 1798451020946673187,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 23,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451022057428805,
+      "call_end_ns": 1798451022057669168,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 24,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451023168519846,
+      "call_end_ns": 1798451023168744437,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 25,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451024278408548,
+      "call_end_ns": 1798451024278611878,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 26,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451025389888096,
+      "call_end_ns": 1798451025390130325,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 991,
+      "a_after_marker": [
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "rejected": [
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 27,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451026501391110,
+      "call_end_ns": 1798451026501623885,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 28,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451027611507252,
+      "call_end_ns": 1798451027611732596,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 29,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451028721385184,
+      "call_end_ns": 1798451028721623173,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 30,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451029830371580,
+      "call_end_ns": 1798451029830594303,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 31,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451030939416819,
+      "call_end_ns": 1798451030939621258,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 32,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451032050600717,
+      "call_end_ns": 1798451032050842642,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 33,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451033160380358,
+      "call_end_ns": 1798451033160583299,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 34,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451034270602658,
+      "call_end_ns": 1798451034270857083,
+      "received": [
+        498,
+        502
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498
+      ]
+    },
+    {
+      "id": 35,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451035380402001,
+      "call_end_ns": 1798451035380629364,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 36,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451036493432569,
+      "call_end_ns": 1798451036493631864,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 37,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451037602514793,
+      "call_end_ns": 1798451037602796462,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 38,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451038712494727,
+      "call_end_ns": 1798451038712701597,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 39,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451039821426966,
+      "call_end_ns": 1798451039821684823,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "rejected": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 40,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451040931405451,
+      "call_end_ns": 1798451040931675043,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 41,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451042041629145,
+      "call_end_ns": 1798451042041833136,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 42,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451043150392652,
+      "call_end_ns": 1798451043150592054,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 43,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451044261460290,
+      "call_end_ns": 1798451044261660051,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 44,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451045371507337,
+      "call_end_ns": 1798451045371715455,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 45,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451046481553318,
+      "call_end_ns": 1798451046481758709,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 993,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 46,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451047590510719,
+      "call_end_ns": 1798451047590689046,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 47,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451048702522121,
+      "call_end_ns": 1798451048702739931,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 48,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451049811425278,
+      "call_end_ns": 1798451049811664337,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 49,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451050922515536,
+      "call_end_ns": 1798451050922717753,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 50,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451052031479855,
+      "call_end_ns": 1798451052031705588,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 51,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451053141522155,
+      "call_end_ns": 1798451053141793974,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 52,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451054251480003,
+      "call_end_ns": 1798451054251697049,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 53,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451055360444679,
+      "call_end_ns": 1798451055360683277,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 54,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451056471396181,
+      "call_end_ns": 1798451056471611403,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 55,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451057582411097,
+      "call_end_ns": 1798451057582665285,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 56,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451058692483233,
+      "call_end_ns": 1798451058692703511,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 57,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451059801488865,
+      "call_end_ns": 1798451059801703302,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 58,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451060912447829,
+      "call_end_ns": 1798451060912637650,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 59,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451062021409706,
+      "call_end_ns": 1798451062021786345,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 60,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451063131496813,
+      "call_end_ns": 1798451063131800534,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 61,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451064240372893,
+      "call_end_ns": 1798451064240596048,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 62,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451065349386574,
+      "call_end_ns": 1798451065349667550,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 63,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451066460509707,
+      "call_end_ns": 1798451066460798615,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 64,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451067570484784,
+      "call_end_ns": 1798451067570676654,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 65,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451068679547418,
+      "call_end_ns": 1798451068679799725,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 66,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451069789536552,
+      "call_end_ns": 1798451069789768468,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 67,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451070900447457,
+      "call_end_ns": 1798451070900690877,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 68,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451072009220524,
+      "call_end_ns": 1798451072009448303,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 991,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 69,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451073118567899,
+      "call_end_ns": 1798451073118771363,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 70,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451074227369420,
+      "call_end_ns": 1798451074227562987,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 71,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451075337523238,
+      "call_end_ns": 1798451075337799597,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "rejected": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 72,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451076447306551,
+      "call_end_ns": 1798451076447538183,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 73,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451077556489491,
+      "call_end_ns": 1798451077556718770,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 74,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451078667590395,
+      "call_end_ns": 1798451078667810411,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "rejected": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 75,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451079776526274,
+      "call_end_ns": 1798451079776749444,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 76,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451080886391351,
+      "call_end_ns": 1798451080886597568,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 77,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451081995577927,
+      "call_end_ns": 1798451081997420611,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 994,
+      "a_after_marker": [
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "rejected": [
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 78,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451083106388032,
+      "call_end_ns": 1798451083106602286,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 79,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451084215431862,
+      "call_end_ns": 1798451084215636768,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 80,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451085325407541,
+      "call_end_ns": 1798451085325614200,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 81,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451086435483601,
+      "call_end_ns": 1798451086435726515,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 82,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451087546483478,
+      "call_end_ns": 1798451087546720044,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 83,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451088657413544,
+      "call_end_ns": 1798451088657661326,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 84,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451089768525775,
+      "call_end_ns": 1798451089769574398,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 995,
+      "a_after_marker": [
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "rejected": [
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 85,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451090878395862,
+      "call_end_ns": 1798451090878599955,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 86,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451091988473554,
+      "call_end_ns": 1798451091988696329,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 87,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451093097507149,
+      "call_end_ns": 1798451093097699772,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "rejected": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 88,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451094206455997,
+      "call_end_ns": 1798451094206667827,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 89,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451095316483308,
+      "call_end_ns": 1798451095316693601,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 90,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451096427498706,
+      "call_end_ns": 1798451096427704810,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "rejected": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 91,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451097538500717,
+      "call_end_ns": 1798451097538760885,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 92,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451098649626318,
+      "call_end_ns": 1798451098649884942,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 93,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451099759421941,
+      "call_end_ns": 1798451099759636836,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 94,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451100868445504,
+      "call_end_ns": 1798451100868647249,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 95,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451101978418704,
+      "call_end_ns": 1798451101978626796,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 96,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451103089391416,
+      "call_end_ns": 1798451103089602296,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 97,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451104199492037,
+      "call_end_ns": 1798451104199688287,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 98,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451105308367974,
+      "call_end_ns": 1798451105308557594,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 99,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451106419485024,
+      "call_end_ns": 1798451106419678274,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 100,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451107532382755,
+      "call_end_ns": 1798451107532589283,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 101,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451108641515398,
+      "call_end_ns": 1798451108641711600,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 102,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451109750613525,
+      "call_end_ns": 1798451109750818787,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 103,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451110860501400,
+      "call_end_ns": 1798451110860718352,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "rejected": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 104,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451111971479350,
+      "call_end_ns": 1798451111971690009,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 105,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451113083518482,
+      "call_end_ns": 1798451113083727185,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 106,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451114194588823,
+      "call_end_ns": 1798451114194792862,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "rejected": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 107,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451115305499107,
+      "call_end_ns": 1798451115305801030,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 108,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451116414459086,
+      "call_end_ns": 1798451116414705218,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 109,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451117525425974,
+      "call_end_ns": 1798451117525655013,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 110,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451118634393063,
+      "call_end_ns": 1798451118634600412,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 111,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451119743165283,
+      "call_end_ns": 1798451119743463681,
+      "received": [
+        498,
+        502
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498
+      ]
+    },
+    {
+      "id": 112,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451120852387618,
+      "call_end_ns": 1798451120852593515,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 113,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451121963376930,
+      "call_end_ns": 1798451121963566388,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 114,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451123073548158,
+      "call_end_ns": 1798451123073758032,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 115,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451124182132498,
+      "call_end_ns": 1798451124182398095,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 116,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451125294479339,
+      "call_end_ns": 1798451125294935806,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 117,
+      "scenario": "faster",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451126404553228,
+      "call_end_ns": 1798451126404769558,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    },
+    {
+      "id": 118,
+      "scenario": "slower",
+      "delay_a_ms": 1,
+      "delay_b_ms": 10,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451127515476502,
+      "call_end_ns": 1798451127515680392,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 1000
+    },
+    {
+      "id": 119,
+      "scenario": "retire",
+      "delay_a_ms": 10,
+      "delay_b_ms": 1,
+      "close_a_at_marker": true,
+      "call_start_ns": 1798451128624444494,
+      "call_end_ns": 1798451128624669911,
+      "received": [
+        500,
+        500
+      ],
+      "accepted": 992,
+      "a_after_marker": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "rejected": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ]
+    },
+    {
+      "id": 120,
+      "scenario": "equal",
+      "delay_a_ms": 1,
+      "delay_b_ms": 1,
+      "close_a_at_marker": false,
+      "call_start_ns": 1798451129735397143,
+      "call_end_ns": 1798451129735578700,
+      "received": [
+        499,
+        501
+      ],
+      "accepted": 1000
+    }
+  ]
+}

@@ -22,3 +22,16 @@ go run .
 ```
 
 For a fresh run, see the [Linux and Docker instructions](01-route-transition/#run-a-new-experiment).
+
+## [02 · Can I stop accepting traffic on the old path?](02-path-migration/)
+
+One receiver, two paths. In [trial 42](02-path-migration/#trial-42),
+packet 501 arrived on B almost 7 ms before packet 500 arrived on A.
+The receiver rejected eight older packets after it saw 501.
+
+From the repository root:
+
+```sh
+cd 02-path-migration
+go run . -trial 42
+```
